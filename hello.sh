@@ -1,6 +1,6 @@
 #! bin/bash
 
-env = $1
+env=$1
 
 echo "the present env is $env"
 
